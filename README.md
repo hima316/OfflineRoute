@@ -1,18 +1,16 @@
-# 🗺️ OfflineRoute – Hybrid Offline Navigation System
+# OfflineRoute – Hybrid Offline Navigation System
 
-A full-stack navigation application that enables users to download geographical regions and calculate routes even without an internet connection.
+OfflineRoute is a navigation application that allows users to download geographical regions beforehand and calculate routes without an active internet connection. It combines online data access with local storage and offline pathfinding.
 
-**A Group Project | Computer Networks**
-
-## 🎯 Problem Statement
+## Problem Statement
 
 Traditional navigation applications depend heavily on internet connectivity for accessing map data and calculating routes. This makes navigation difficult in areas with poor or unavailable network connections.
 
-## 💡 Solution
+## Solution
 
 OfflineRoute provides a hybrid online-offline navigation system. Users can download road network data and map tiles beforehand, store them locally, and calculate new routes without internet connectivity using locally stored data.
 
-## ✨ Features
+## Features
 
 - **Interactive Navigation:** Map visualization, location detection, destination search and turn-by-turn directions.
 - **Offline Maps:** Download geographical regions and store map tiles and road network data locally.
@@ -23,7 +21,7 @@ OfflineRoute provides a hybrid online-offline navigation system. Users can downl
 - **Automatic Synchronization:** Queue offline actions and synchronize them when connectivity returns.
 - **Network Monitoring:** Visualize HTTP caching, response times and simulated network conditions.
 
-## 🛠️ Tech Stack
+## Tech Stack
 
 | Component | Technology |
 |---|---|
@@ -34,7 +32,7 @@ OfflineRoute provides a hybrid online-offline navigation system. Users can downl
 | Offline Storage | IndexedDB |
 | Routing Algorithms | A*, Dijkstra |
 
-## 🏗️ Architecture
+## Architecture
 
 OfflineRoute follows a hybrid client-server and edge-computing architecture.
 
@@ -57,7 +55,7 @@ OfflineRoute follows a hybrid client-server and edge-computing architecture.
                 Flask Backend
 ```
 
-## 🔄 Workflow
+## Workflow
 
 1. User downloads a geographical region while online.
 2. Road network data and map tiles are stored in IndexedDB.
@@ -65,7 +63,7 @@ OfflineRoute follows a hybrid client-server and edge-computing architecture.
 4. The application checks cached routes or calculates a new route using the local A* algorithm.
 5. Offline actions are queued and synchronized when connectivity is restored.
 
-## 🌐 Computer Networks Concepts
+## Computer Networks Concepts
 
 | Concept | Implementation |
 |---|---|
@@ -79,7 +77,7 @@ OfflineRoute follows a hybrid client-server and edge-computing architecture.
 | CORS | Cross-origin request handling and HTTP headers |
 | Network Simulation | Normal, Slow 3G, Flaky and Offline modes |
 
-## ⚙️ Setup
+## Setup
 
 **Prerequisites:** Python 3.9+, Node.js 18+ and npm.
 
@@ -95,7 +93,7 @@ python run_app.py
 
 Open `http://127.0.0.1:5000` in your browser.
 
-## 🚀 Future Improvements
+## Future Improvements
 
 - Expand offline map coverage to more geographical regions.
 - Improve route optimization using real-time traffic data when online.
